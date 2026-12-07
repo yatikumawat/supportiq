@@ -1,0 +1,79 @@
+{
+  "cv_scores": {
+    "naive_bayes": {
+      "mean": 0.9599,
+      "std": 0.0112
+    },
+    "linear_svc": {
+      "mean": 0.9593,
+      "std": 0.0116
+    },
+    "random_forest": {
+      "mean": 0.9518,
+      "std": 0.0084
+    },
+    "logistic_regression": {
+      "mean": 0.9599,
+      "std": 0.0118
+    }
+  },
+  "best_params": {
+    "clf__C": "0.5",
+    "tfidf__ngram_range": "(1, 1)"
+  },
+  "test_accuracy": 0.9684,
+  "test_macro_f1": 0.9686,
+  "per_class": {
+    "account_access": {
+      "precision": 0.9855072463768116,
+      "recall": 0.9855072463768116,
+      "f1-score": 0.9855072463768116,
+      "support": 69.0
+    },
+    "billing": {
+      "precision": 0.9726027397260274,
+      "recall": 0.9594594594594594,
+      "f1-score": 0.9659863945578231,
+      "support": 74.0
+    },
+    "product_inquiry": {
+      "precision": 0.967391304347826,
+      "recall": 0.978021978021978,
+      "f1-score": 0.9726775956284153,
+      "support": 91.0
+    },
+    "refund_return": {
+      "precision": 0.9634146341463414,
+      "recall": 0.9518072289156626,
+      "f1-score": 0.9575757575757575,
+      "support": 83.0
+    },
+    "shipping_delivery": {
+      "precision": 0.9761904761904762,
+      "recall": 0.9647058823529412,
+      "f1-score": 0.9704142011834319,
+      "support": 85.0
+    },
+    "technical_issue": {
+      "precision": 0.9466666666666667,
+      "recall": 0.9726027397260274,
+      "f1-score": 0.9594594594594594,
+      "support": 73.0
+    },
+    "accuracy": 0.968421052631579,
+    "macro avg": {
+      "precision": 0.9686288445756914,
+      "recall": 0.9686840891421467,
+      "f1-score": 0.9686034424636166,
+      "support": 475.0
+    },
+    "weighted avg": {
+      "precision": 0.9685294383418562,
+      "recall": 0.968421052631579,
+      "f1-score": 0.9684235577250206,
+      "support": 475.0
+    }
+  },
+  "n_train": 1898,
+  "n_test": 475
+}

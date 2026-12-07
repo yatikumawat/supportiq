@@ -1,0 +1,21 @@
+[
+  {"question": "How long do credit card refunds take?", "expected_doc": "refund_policy"},
+  {"question": "What is the return window for products?", "expected_doc": "refund_policy"},
+  {"question": "Can I exchange for a different colour?", "expected_doc": "refund_policy"},
+  {"question": "How fast is express shipping to Jaipur?", "expected_doc": "shipping_policy"},
+  {"question": "My package arrived damaged what should I do", "expected_doc": "shipping_policy"},
+  {"question": "Tracking says delivered but I did not get it", "expected_doc": "shipping_policy"},
+  {"question": "The password reset email is not arriving", "expected_doc": "account_help"},
+  {"question": "My account got locked after failed logins", "expected_doc": "account_help"},
+  {"question": "How do I delete my account permanently", "expected_doc": "account_help"},
+  {"question": "I was charged twice for one order", "expected_doc": "billing_faq"},
+  {"question": "How do I cancel my subscription renewal", "expected_doc": "billing_faq"},
+  {"question": "Where can I download my GST invoice", "expected_doc": "billing_faq"},
+  {"question": "My bluetooth earbuds will not pair with my phone", "expected_doc": "troubleshooting"},
+  {"question": "The app keeps crashing on my phone", "expected_doc": "troubleshooting"},
+  {"question": "Device does not turn on after charging", "expected_doc": "troubleshooting"},
+  {"question": "Does the smart watch work with iPhone", "expected_doc": "product_faq"},
+  {"question": "Do you give discounts for bulk orders", "expected_doc": "product_faq"},
+  {"question": "What does the warranty cover", "expected_doc": "product_faq"},
+  {"question": "How long does the earbud battery last", "expected_doc": "product_faq"}
+]
